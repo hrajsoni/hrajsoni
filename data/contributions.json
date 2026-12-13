@@ -1,66 +1,15 @@
 {
   "username": "hrajsoni",
-  "updated_at": "2026-12-12T22:12:11.229515+00:00",
-  "total_contributions": 2479,
-  "active_days": 334,
-  "longest_streak": 247,
-  "current_streak": 79,
+  "updated_at": "2026-12-13T21:37:52.065616+00:00",
+  "total_contributions": 2445,
+  "active_days": 328,
+  "longest_streak": 240,
+  "current_streak": 80,
   "best_day": {
     "date": "2026-04-26",
     "count": 28
   },
   "weeks": [
-    [
-      {
-        "date": "2025-12-07",
-        "count": 5,
-        "level": 2,
-        "weekday": 0,
-        "description": "5 contributions on December 7th."
-      },
-      {
-        "date": "2025-12-08",
-        "count": 5,
-        "level": 2,
-        "weekday": 1,
-        "description": "5 contributions on December 8th."
-      },
-      {
-        "date": "2025-12-09",
-        "count": 5,
-        "level": 2,
-        "weekday": 2,
-        "description": "5 contributions on December 9th."
-      },
-      {
-        "date": "2025-12-10",
-        "count": 5,
-        "level": 2,
-        "weekday": 3,
-        "description": "5 contributions on December 10th."
-      },
-      {
-        "date": "2025-12-11",
-        "count": 5,
-        "level": 2,
-        "weekday": 4,
-        "description": "5 contributions on December 11th."
-      },
-      {
-        "date": "2025-12-12",
-        "count": 5,
-        "level": 2,
-        "weekday": 5,
-        "description": "5 contributions on December 12th."
-      },
-      {
-        "date": "2025-12-13",
-        "count": 5,
-        "level": 2,
-        "weekday": 6,
-        "description": "5 contributions on December 13th."
-      }
-    ],
     [
       {
         "date": "2025-12-14",
@@ -2707,11 +2656,26 @@
       },
       {
         "date": "2026-12-12",
+        "count": 1,
+        "level": 1,
+        "weekday": 6,
+        "description": "1 contribution on December 12th."
+      }
+    ],
+    [
+      {
+        "date": "2026-12-13",
         "count": 0,
         "level": 0,
-        "weekday": 6,
-        "description": "No contributions on December 12th."
-      }
+        "weekday": 0,
+        "description": "No contributions on December 13th."
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   ],
   "month_labels": [
@@ -2721,103 +2685,54 @@
     },
     {
       "name": "Jan",
-      "col": 4
+      "col": 3
     },
     {
       "name": "Feb",
-      "col": 8
+      "col": 7
     },
     {
       "name": "Mar",
-      "col": 12
+      "col": 11
     },
     {
       "name": "Apr",
-      "col": 17
+      "col": 16
     },
     {
       "name": "May",
-      "col": 21
+      "col": 20
     },
     {
       "name": "Jun",
-      "col": 26
+      "col": 25
     },
     {
       "name": "Jul",
-      "col": 30
+      "col": 29
     },
     {
       "name": "Aug",
-      "col": 34
+      "col": 33
     },
     {
       "name": "Sep",
-      "col": 39
+      "col": 38
     },
     {
       "name": "Oct",
-      "col": 43
+      "col": 42
     },
     {
       "name": "Nov",
-      "col": 47
+      "col": 46
     },
     {
       "name": "Dec",
-      "col": 52
+      "col": 51
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 5,
-      "level": 2,
-      "weekday": 0,
-      "description": "5 contributions on December 7th."
-    },
-    {
-      "date": "2025-12-08",
-      "count": 5,
-      "level": 2,
-      "weekday": 1,
-      "description": "5 contributions on December 8th."
-    },
-    {
-      "date": "2025-12-09",
-      "count": 5,
-      "level": 2,
-      "weekday": 2,
-      "description": "5 contributions on December 9th."
-    },
-    {
-      "date": "2025-12-10",
-      "count": 5,
-      "level": 2,
-      "weekday": 3,
-      "description": "5 contributions on December 10th."
-    },
-    {
-      "date": "2025-12-11",
-      "count": 5,
-      "level": 2,
-      "weekday": 4,
-      "description": "5 contributions on December 11th."
-    },
-    {
-      "date": "2025-12-12",
-      "count": 5,
-      "level": 2,
-      "weekday": 5,
-      "description": "5 contributions on December 12th."
-    },
-    {
-      "date": "2025-12-13",
-      "count": 5,
-      "level": 2,
-      "weekday": 6,
-      "description": "5 contributions on December 13th."
-    },
     {
       "date": "2025-12-14",
       "count": 5,
@@ -5361,10 +5276,17 @@
     },
     {
       "date": "2026-12-12",
+      "count": 1,
+      "level": 1,
+      "weekday": 6,
+      "description": "1 contribution on December 12th."
+    },
+    {
+      "date": "2026-12-13",
       "count": 0,
       "level": 0,
-      "weekday": 6,
-      "description": "No contributions on December 12th."
+      "weekday": 0,
+      "description": "No contributions on December 13th."
     }
   ]
 }
